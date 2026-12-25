@@ -1,6 +1,6 @@
-# SuperSuboi — Zapret-only Windows UI
+# Zapret-FluentGUI — Lightweight Windows DPI Bypass GUI
 
-SuperSuboi is a Windows GUI for [Zapret](https://github.com/bol-van/zapret).
+Zapret-FluentGUI (formerly SuperSuboi) is a Windows GUI for [Zapret](https://github.com/bol-van/zapret).
 This fork uses **Zapret `winws.exe` only**. GoodbyeDPI, ByeDPI, SpoofDPI,
 and ProxiFyre are not selectable engines or visible setup options.
 
