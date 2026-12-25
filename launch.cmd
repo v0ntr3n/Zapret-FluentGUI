@@ -157,6 +157,11 @@ if not exist "config.properties" (
     if errorlevel 1 exit /b 1
     echo [INFO] Created config.properties with runnable defaults.
 )
+if not exist "data\settings\settings.ini" if exist "data\settings\settings.ini.example" (
+    copy /Y "data\settings\settings.ini.example" "data\settings\settings.ini" >nul
+    if errorlevel 1 exit /b 1
+    echo [INFO] Created data\settings\settings.ini from settings.ini.example.
+)
 exit /b 0
 
 :find_python

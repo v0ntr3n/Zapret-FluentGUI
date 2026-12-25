@@ -107,7 +107,7 @@ class ZapretOnlyTests(unittest.TestCase):
                 self.assertTrue((resource.parent / path).is_file())
 
     def test_default_configuration_uses_zapret(self):
-        config = source("data/settings/settings.ini")
+        config = source("data/settings/settings.ini.example")
         self.assertRegex(config, r"(?m)^engine\s*=\s*zapret\s*$")
         self.assertRegex(config, r"(?m)^zapret\s*=\s*True\s*$")
 

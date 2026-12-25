@@ -131,7 +131,6 @@ venv.bak/
 .mypy_cache/
 .dmypy.json
 dmypy.json
-data/settings/settings.ini
 _portable.zip
 data/settings/_settings.ini
 update.exe
